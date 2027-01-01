@@ -1,0 +1,26 @@
+node_id,lat,lon,name
+N_0_0,28.6139,77.209,Row 0 St & Col 0 Ave
+N_0_1,28.6139,77.2141,Row 0 St & Col 1 Ave
+N_0_2,28.6139,77.2192,Row 0 St & Central Arterial
+N_0_3,28.6139,77.2243,Row 0 St & Col 3 Ave
+N_0_4,28.6139,77.2294,Row 0 St & Col 4 Ave
+N_1_0,28.6184,77.209,Row 1 St & Col 0 Ave
+N_1_1,28.6184,77.2141,Row 1 St & Col 1 Ave
+N_1_2,28.6184,77.2192,Row 1 St & Central Arterial
+N_1_3,28.6184,77.2243,Row 1 St & Col 3 Ave
+N_1_4,28.6184,77.2294,Row 1 St & Col 4 Ave
+N_2_0,28.6229,77.209,Express Toll Ave & Col 0 Ave
+N_2_1,28.6229,77.2141,Express Toll Ave & Col 1 Ave
+N_2_2,28.6229,77.2192,Express Toll Ave & Central Arterial
+N_2_3,28.6229,77.2243,Express Toll Ave & Col 3 Ave
+N_2_4,28.6229,77.2294,Express Toll Ave & Col 4 Ave
+N_3_0,28.6274,77.209,Row 3 St & Col 0 Ave
+N_3_1,28.6274,77.2141,Row 3 St & Col 1 Ave
+N_3_2,28.6274,77.2192,Row 3 St & Central Arterial
+N_3_3,28.6274,77.2243,Row 3 St & Col 3 Ave
+N_3_4,28.6274,77.2294,Row 3 St & Col 4 Ave
+N_4_0,28.6319,77.209,Row 4 St & Col 0 Ave
+N_4_1,28.6319,77.2141,Row 4 St & Col 1 Ave
+N_4_2,28.6319,77.2192,Row 4 St & Central Arterial
+N_4_3,28.6319,77.2243,Row 4 St & Col 3 Ave
+N_4_4,28.6319,77.2294,Row 4 St & Col 4 Ave

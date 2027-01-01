@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Environment & Secrets
+.env
+.env.*
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
